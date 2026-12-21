@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Thị Anh Thi — Portfolio Thực tập sinh Kế toán &amp; Tài chính</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Nguyễn Thị Anh Thi</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#about" data-i18n="navAbout">Giới thiệu</a>
+        <a href="#experience" data-i18n="navExp">Kinh nghiệm</a>
+        <a href="#showcase" data-i18n="navWork">Minh họa quy trình</a>
+        <a href="#education" data-i18n="navEdu">Học vấn</a>
+        <a href="#contact" data-i18n="navContact">Liên hệ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
+        <a class="btn btn-blue btn-sm" href="./assets/CV_Nguyen_Thi_Anh_Thi.pdf" target="_blank" rel="noopener">
+          <span data-i18n="downloadCv">Tải CV PDF</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO (FULL-BLEED WHITE) -->
+    <section class="band band-white hero-band" id="about">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker" data-i18n="statusText">Thực tập sinh Kế toán – Tài chính · TP. Hồ Chí Minh</div>
+          <h1>Nguyễn Thị Anh Thi</h1>
+          <div class="hero-role" data-i18n="heroRole">Cử nhân Ngân hàng &amp; Tài chính · Đại học Tôn Đức Thắng</div>
+          <p class="hero-summary" data-i18n="heroSummary">
+            Tốt nghiệp loại Khá chuyên ngành Ngân hàng &amp; Tài chính, định hướng phát triển trong môi trường kế toán – tài chính khách sạn và dịch vụ. Thế mạnh thực hành Microsoft Excel để nhập liệu, xử lý dữ liệu thô, sắp xếp hệ thống file – chứng từ theo ngày tháng gọn gàng và quản lý tiến độ công việc qua Google Calendar.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#showcase" class="btn btn-blue">
+              <span data-i18n="ctaShowcase">Xem minh họa quy trình</span>
+            </a>
+            <a href="./assets/CV_Nguyen_Thi_Anh_Thi.pdf" target="_blank" rel="noopener" class="btn btn-line">
+              <span data-i18n="downloadCv">Tải CV PDF</span>
+            </a>
+            <button id="copyEmailHero" type="button" class="btn btn-line">
+              <span data-i18n="ctaCopyEmail">Sao chép Email</span>
+            </button>
+          </div>
+
+          <div class="meta-strip">
+            <div>
+              <div class="meta-label" data-i18n="metaGrad">Xếp loại tốt nghiệp</div>
+              <div class="meta-value" data-i18n="metaGradVal">Loại Khá (06/2026)</div>
+            </div>
+            <div>
+              <div class="meta-label" data-i18n="metaLang">Ngoại ngữ</div>
+              <div class="meta-value" data-i18n="metaLangVal">Tiếng Anh — Aptis ESOL</div>
+            </div>
+            <div>
+              <div class="meta-label" data-i18n="fact3Label">Thế mạnh cốt lõi</div>
+              <div class="meta-value" data-i18n="fact3Val">Excel &amp; Google Calendar</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portrait-wrap">
+          <img src="./assets/avatar.jpg" alt="Nguyễn Thị Anh Thi">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PILLARS (FULL-BLEED SOFT BLUE TINT) -->
+    <section class="band band-blue-tint">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="pillarsEyebrow">Giá trị cho vị trí Trainee</div>
+            <h2 class="section-title" data-i18n="pillarsTitle">Chính xác với số liệu nhỏ, gọn gàng với từng bộ hồ sơ</h2>
+            <p class="section-desc" data-i18n="pillarsDesc">
+              Tập trung làm tốt nền tảng của một thực tập sinh: tiếp nhận nhanh, nhập liệu sạch, phân loại chứng từ rõ ngày tháng và không trễ hạn.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <h3 data-i18n="p1Title">Excel &amp; Tổng hợp dữ liệu thô</h3>
+            <p data-i18n="p1Desc">Thành thạo Microsoft Excel, Word, PowerPoint (MOS) để nhập liệu, rà soát lỗi trùng/thiếu, chuẩn hóa bảng dữ liệu từ nguồn thô.</p>
+          </div>
+
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <h3 data-i18n="p2Title">Hệ thống file &amp; Chứng từ theo ngày</h3>
+            <p data-i18n="p2Desc">Đặt tên tệp nhất quán, phân thư mục theo tháng/loại hồ sơ (hóa đơn, hợp đồng, phiếu thanh toán) giúp tra cứu lại trong vài giây.</p>
+          </div>
+
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <h3 data-i18n="p3Title">Quản lý thời gian &amp; Google Calendar</h3>
+            <p data-i18n="p3Desc">Thói quen lên lịch tuần và cài nhắc hẹn tự động cho hạn chứng từ, đối chiếu và tổng hợp dữ liệu, hạn chế sót việc khi cao điểm.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCE & PROJECTS (FULL-BLEED WHITE) -->
+    <section class="band band-white" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="expEyebrow">Kinh nghiệm &amp; Dự án</div>
+            <h2 class="section-title" data-i18n="expTitle">Quá trình làm việc và rèn luyện thực tế</h2>
+          </div>
+
+          <div class="tab-line">
+            <button type="button" class="tab-btn active" data-exp-filter="all" data-i18n="tabAll">Tất cả (5)</button>
+            <button type="button" class="tab-btn" data-exp-filter="work" data-i18n="tabWork">Kinh nghiệm làm việc (2)</button>
+            <button type="button" class="tab-btn" data-exp-filter="project" data-i18n="tabProj">Dự án &amp; Hoạt động (3)</button>
+          </div>
+        </div>
+
+        <div class="exp-table">
+          <div class="exp-row" data-cat="work">
+            <div>
+              <div class="exp-period">04/2023 – nay</div>
+              <div class="exp-org">Công ty TNHH Gia Sư Tri Thức</div>
+            </div>
+            <div>
+              <div class="exp-role" data-lang-block="vi">Trợ giảng Tin học Văn phòng (MOS)</div>
+              <div class="exp-role" data-lang-block="en" style="display:none">Teaching Assistant – Microsoft Office Specialist (MOS)</div>
+              <ul class="exp-bullets" data-lang-block="vi">
+                <li>Hỗ trợ giảng dạy và hướng dẫn thực hành Microsoft Office (Excel, Word, PowerPoint) cho các học viên từ ngân hàng và doanh nghiệp (Techcombank, Unilever, Khe Group, AnphaTech...).</li>
+                <li>Lên lịch học, cài đặt nhắc lịch qua Google Calendar và chuẩn bị giáo trình, bài tập thực hành có hệ thống, rõ ràng.</li>
+                <li>Theo dõi tiến độ nộp bài và tổng hợp bảng dữ liệu điểm danh hằng tuần đầy đủ, đúng thời hạn.</li>
+              </ul>
+              <ul class="exp-bullets" data-lang-block="en" style="display:none">
+                <li>Supported Microsoft Office (Excel, Word, PowerPoint) hands-on training for corporate learners (Techcombank, Unilever, Khe Group, AnphaTech...).</li>
+                <li>Scheduled classes, set automated reminders via Google Calendar, and prepared structured slides and exercises.</li>
+                <li>Tracked learner homework submissions and compiled weekly attendance summaries accurately on schedule.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-row" data-cat="work">
+            <div>
+              <div class="exp-period">04/2024 – 10/2024</div>
+              <div class="exp-org">Tiệm bánh Tous Les Jours</div>
+            </div>
+            <div>
+              <div class="exp-role" data-lang-block="vi">Nhân viên Chăm sóc Khách hàng &amp; Bán hàng (Bán thời gian)</div>
+              <div class="exp-role" data-lang-block="en" style="display:none">Customer Service &amp; Bakery Sales Assistant (Part-time)</div>
+              <ul class="exp-bullets" data-lang-block="vi">
+                <li>Tư vấn khách hàng chọn sản phẩm phù hợp cho sự kiện và sinh nhật với thái độ lịch sự, chu đáo.</li>
+                <li>Giới thiệu thêm các dòng sản phẩm phù hợp nhu cầu, góp phần duy trì doanh số hằng ngày ổn định.</li>
+                <li>Tiếp nhận và kiểm tra khoảng 30 đơn đặt hàng mỗi ngày, ghi nhận chính xác số lượng, thông tin đơn và thời gian giao nhận.</li>
+              </ul>
+              <ul class="exp-bullets" data-lang-block="en" style="display:none">
+                <li>Advised customers on pastries and event cakes with attentive, professional service etiquette.</li>
+                <li>Recommended higher-value options tailored to customer needs, supporting steady daily sales.</li>
+                <li>Handled and verified around 30 cake/pastry orders per day with accurate quantities, notes, and delivery schedules.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-row" data-cat="project">
+            <div>
+              <div class="exp-period">11/2021 – 04/2022</div>
+              <div class="exp-org">APPEN LIMITED – New South Wales, Úc</div>
+            </div>
+            <div>
+              <div class="exp-role" data-lang-block="vi">Trợ lý Đảm bảo Chất lượng (QA) – Làm việc từ xa</div>
+              <div class="exp-role" data-lang-block="en" style="display:none">Quality Assurance Assistant (QA) – Remote</div>
+              <ul class="exp-bullets" data-lang-block="vi">
+                <li>Phân loại, sắp xếp hơn 300 tệp dữ liệu song ngữ theo cấu trúc thư mục rõ ràng và rà soát dữ liệu thô để đảm bảo tính nhất quán.</li>
+                <li>Hỗ trợ tổng hợp tài liệu hướng dẫn kiểm tra dữ liệu, giúp cộng tác viên mới làm quen quy trình nhanh hơn.</li>
+              </ul>
+              <ul class="exp-bullets" data-lang-block="en" style="display:none">
+                <li>Categorized and organized 300+ bilingual files in structured folders and audited raw product data for consistency.</li>
+                <li>Compiled QA reference guides to help new contributors onboard faster and follow data standards.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-row" data-cat="project">
+            <div>
+              <div class="exp-period">11/2021 – 04/2022</div>
+              <div class="exp-org">CTCP Công nghệ &amp; Truyền thông Kỹ thuật số LTA</div>
+            </div>
+            <div>
+              <div class="exp-role" data-lang-block="vi">Thiết kế hồ sơ công ty – LTA Digital</div>
+              <div class="exp-role" data-lang-block="en" style="display:none">Company Profile Designer – LTA Digital</div>
+              <ul class="exp-bullets" data-lang-block="vi">
+                <li>Phối hợp cùng bộ phận Nhân sự rà soát, đối chiếu hồ sơ năng lực qua nhiều vòng kiểm tra chi tiết, đảm bảo tính chỉn chu và đúng tiến độ.</li>
+                <li>Sắp xếp nội dung trình bày mạch lạc, phục vụ công tác giới thiệu doanh nghiệp với đối tác.</li>
+              </ul>
+              <ul class="exp-bullets" data-lang-block="en" style="display:none">
+                <li>Collaborated with HR to review and refine the official company capability profile through multiple detail-oriented revision rounds.</li>
+                <li>Structured content clearly and cleanly to support client and partner presentations.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-row" data-cat="project">
+            <div>
+              <div class="exp-period">05/2023 – 09/2025</div>
+              <div class="exp-org" data-lang-block="vi">Chiến dịch Mùa hè Xanh</div>
+              <div class="exp-org" data-lang-block="en" style="display:none">Green Summer Volunteer Campaign</div>
+            </div>
+            <div>
+              <div class="exp-role" data-lang-block="vi">Tình nguyện viên cộng đồng</div>
+              <div class="exp-role" data-lang-block="en" style="display:none">Community Volunteer</div>
+              <ul class="exp-bullets" data-lang-block="vi">
+                <li>Tham gia các dự án phát triển cộng đồng tại địa phương, phối hợp nhịp nhàng theo nhóm trong môi trường thực tế.</li>
+                <li>Rèn luyện tinh thần trách nhiệm, sự kiên nhẫn và kỹ năng giao tiếp phối hợp công việc.</li>
+              </ul>
+              <ul class="exp-bullets" data-lang-block="en" style="display:none">
+                <li>Participated in local community development projects alongside student teams.</li>
+                <li>Strengthened teamwork, accountability, and practical communication under group timelines.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE WORKFLOW SHOWCASE (FULL-BLEED SOFT BLUE TINT) -->
+    <section class="band band-blue-tint" id="showcase">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="showEyebrow">Minh họa năng lực thực hành</div>
+            <h2 class="section-title" data-i18n="showTitle">Cách tôi tổ chức chứng từ, Excel và lịch làm việc</h2>
+            <p class="section-desc" data-i18n="showDesc">Bấm chuyển giữa 3 mục bên dưới để xem quy chuẩn lưu file, bảng tổng hợp dữ liệu mẫu và lịch nhắc việc hằng tuần.</p>
+          </div>
+        </div>
+
+        <div class="tab-line">
+          <button type="button" class="tab-btn active" data-show-tab="panel-folder" data-i18n="showTab1">1. Hệ thống thư mục &amp; chứng từ</button>
+          <button type="button" class="tab-btn" data-show-tab="panel-excel" data-i18n="showTab2">2. Bảng tổng hợp Excel</button>
+          <button type="button" class="tab-btn" data-show-tab="panel-calendar" data-i18n="showTab3">3. Lịch Google Calendar</button>
+        </div>
+
+        <p class="showcase-note" data-i18n="showNote">Lưu ý minh bạch: Đây là dữ liệu mẫu minh họa quy trình làm việc (không dùng số liệu nội bộ của bất kỳ doanh nghiệp nào).</p>
+
+        <!-- Panel 1 -->
+        <div id="panel-folder" class="showcase-panel active">
+          <div class="folder-grid">
+            <div class="tree-col">
+              <button type="button" class="tree-item active" data-folder="invoices">
+                <span data-i18n="f1">01_Hoa_Don_Dau_Vao</span>
+                <span class="tree-count">4 files</span>
+              </button>
+              <button type="button" class="tree-item" data-folder="contracts">
+                <span data-i18n="f2">02_Hop_Dong_Thue_Nha_Thau</span>
+                <span class="tree-count">4 files</span>
+              </button>
+              <button type="button" class="tree-item" data-folder="payments">
+                <span data-i18n="f3">03_Ho_So_Thanh_Toan</span>
+                <span class="tree-count">3 files</span>
+              </button>
+              <button type="button" class="tree-item" data-folder="qa">
+                <span data-i18n="f4">04_Du_Lieu_Tho_Va_Doi_Chieu</span>
+                <span class="tree-count">3 files</span>
+              </button>
+            </div>
+
+            <div class="file-col">
+              <div class="file-col-head" id="folderTitle">01_Hoa_Don_Dau_Vao / 2026-12</div>
+              <div id="folderFiles"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2 -->
+        <div id="panel-excel" class="showcase-panel">
+          <div class="excel-toolbar">
+            <input id="excelSearch" class="excel-search" type="text" data-i18n-ph="searchPh" placeholder="Tìm theo mã, đối tác hoặc nhóm chi phí...">
+            <div id="excelStats" class="excel-stats"></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="colDate">Ngày CT</th>
+                  <th data-i18n="colCode">Mã chứng từ</th>
+                  <th data-i18n="colPartner">Đối tác / NCC</th>
+                  <th data-i18n="colGroup">Phân loại</th>
+                  <th data-i18n="colAmount">Số tiền (VNĐ)</th>
+                  <th data-i18n="colStatus">Trạng thái</th>
+                </tr>
+              </thead>
+              <tbody id="excelBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Panel 3 -->
+        <div id="panel-calendar" class="showcase-panel">
+          <div class="cal-grid" data-lang-block="vi">
+            <div class="cal-day">
+              <div class="cal-day-head">Thứ 2</div>
+              <div class="cal-event">
+                <div class="cal-time">08:30 – 10:00</div>
+                <div>Thu thập &amp; phân loại hóa đơn cuối tuần vào thư mục ngày</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">14:00 (Nhắc hẹn)</div>
+                <div>Kiểm tra hợp đồng thuê đến hạn thanh toán trong tuần</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Thứ 3</div>
+              <div class="cal-event">
+                <div class="cal-time">09:00 – 11:30</div>
+                <div>Nhập liệu chứng từ thô lên bảng tổng hợp Excel</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">16:00</div>
+                <div>Rà soát chứng từ thiếu chữ ký / ngày tháng</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Thứ 4</div>
+              <div class="cal-event">
+                <div class="cal-time">09:00 – 11:00</div>
+                <div>Cập nhật hồ sơ nhà thầu &amp; chứng từ Thu mua</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">15:00</div>
+                <div>Sắp xếp bản cứng vào bìa còng theo thứ tự ngày</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Thứ 5</div>
+              <div class="cal-event">
+                <div class="cal-time">09:30 (Nhắc hẹn)</div>
+                <div>Đối chiếu danh sách đề nghị thanh toán trước thứ 6</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">14:00 – 16:30</div>
+                <div>Tổng hợp bảng dữ liệu công việc theo yêu cầu</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Thứ 6</div>
+              <div class="cal-event">
+                <div class="cal-time">10:00 – 11:30</div>
+                <div>Kiểm tra chéo dữ liệu tuần, sao lưu file gọn gàng</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">16:30</div>
+                <div>Chốt đầu việc còn tồn sang thứ 2 tuần kế tiếp</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cal-grid" data-lang-block="en" style="display:none">
+            <div class="cal-day">
+              <div class="cal-day-head">Monday</div>
+              <div class="cal-event">
+                <div class="cal-time">08:30 – 10:00</div>
+                <div>Sort incoming weekend invoices into date-indexed folders</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">14:00 (Reminder)</div>
+                <div>Check lease/vendor contracts due this week</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Tuesday</div>
+              <div class="cal-event">
+                <div class="cal-time">09:00 – 11:30</div>
+                <div>Enter raw voucher records into Excel summary log</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">16:00</div>
+                <div>Flag missing dates or unsigned supporting slips</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Wednesday</div>
+              <div class="cal-event">
+                <div class="cal-time">09:00 – 11:00</div>
+                <div>Update contractor &amp; purchasing document binders</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">15:00</div>
+                <div>Archive physical receipts in chronological order</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Thursday</div>
+              <div class="cal-event">
+                <div class="cal-time">09:30 (Reminder)</div>
+                <div>Review payment requests scheduled ahead of Friday cutoff</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">14:00 – 16:30</div>
+                <div>Prepare weekly data tables as assigned by supervisor</div>
+              </div>
+            </div>
+            <div class="cal-day">
+              <div class="cal-day-head">Friday</div>
+              <div class="cal-event">
+                <div class="cal-time">10:00 – 11:30</div>
+                <div>Cross-check weekly log &amp; verify clean folder backup</div>
+              </div>
+              <div class="cal-event">
+                <div class="cal-time">16:30</div>
+                <div>Roll over open items to next Monday's calendar queue</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & SKILLS (FULL-BLEED WHITE) -->
+    <section class="band band-white" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="eduEyebrow">Học vấn &amp; Công cụ</div>
+            <h2 class="section-title" data-i18n="eduTitle">Nền tảng chuyên môn và kỹ năng hỗ trợ</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-block">
+            <div class="edu-school" data-i18n="eduSchool">Đại học Tôn Đức Thắng</div>
+            <div class="edu-degree" data-i18n="eduDegree">Cử nhân Ngân hàng và Tài chính · 09/2022 – 06/2026</div>
+            <div class="edu-rank" data-i18n="eduRank">Xếp loại tốt nghiệp: Loại Khá</div>
+            <p style="color:var(--muted); font-size:14.2px;" data-i18n="eduCourses">
+              Môn học nền tảng: Quản lý tài chính, Phân tích đầu tư — hỗ trợ đọc hiểu số liệu và nghiệp vụ tài chính doanh nghiệp.
+            </p>
+          </div>
+
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-name" data-lang-block="vi">Tin học văn phòng</div>
+              <div class="skill-name" data-lang-block="en" style="display:none">Office Suite</div>
+              <div class="skill-desc" data-lang-block="vi">Microsoft Excel (nhập liệu, tổng hợp và xử lý dữ liệu thô; hệ thống file và chứng từ theo ngày tháng), Word, PowerPoint (MOS) và Canva.</div>
+              <div class="skill-desc" data-lang-block="en" style="display:none">Microsoft Excel (data entry, raw data consolidation, date-indexed file &amp; voucher organization), Word, PowerPoint (MOS), and Canva.</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name" data-lang-block="vi">Quản lý thời gian</div>
+              <div class="skill-name" data-lang-block="en" style="display:none">Time Management</div>
+              <div class="skill-desc" data-lang-block="vi">Sử dụng Google Calendar và công cụ nhắc lịch để theo dõi các mốc thời hạn chứng từ, đối chiếu và tiến độ công việc hằng tuần.</div>
+              <div class="skill-desc" data-lang-block="en" style="display:none">Using Google Calendar and reminder workflows to stay on top of document deadlines, follow-ups, and weekly deliverables.</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name" data-lang-block="vi">Ngôn ngữ</div>
+              <div class="skill-name" data-lang-block="en" style="display:none">Languages</div>
+              <div class="skill-desc" data-lang-block="vi">Tiếng Anh (chứng chỉ Aptis ESOL – đọc hiểu tài liệu &amp; giao tiếp công việc), Tiếng Việt (Bản ngữ).</div>
+              <div class="skill-desc" data-lang-block="en" style="display:none">English (Aptis ESOL – workplace reading &amp; communication), Vietnamese (Native).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT (FULL-BLEED DEEP NAVY) -->
+    <section class="band band-navy" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="contact-kicker">Liên hệ ứng tuyển</div>
+            <h2 data-i18n="contactTitle">Sẵn sàng trao đổi cho vị trí Thực tập sinh Kế toán – Tài chính</h2>
+            <p data-i18n="contactDesc">Cảm ơn Anh/Chị đã dành thời gian xem hồ sơ. Rất mong có cơ hội phỏng vấn trực tiếp để trình bày rõ hơn về quá trình học tập và làm việc của em.</p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:anhthi20041105@gmail.com" class="btn btn-white">anhthi20041105@gmail.com</a>
+            <button id="copyEmailFooter" type="button" class="btn btn-ghost-white" data-i18n="ctaCopyEmail">Sao chép Email</button>
+            <button id="copyPhoneFooter" type="button" class="btn btn-ghost-white" data-i18n="copyPhone">Sao chép SĐT</button>
+            <a href="./assets/CV_Nguyen_Thi_Anh_Thi.pdf" target="_blank" rel="noopener" class="btn btn-ghost-white" data-i18n="downloadCv">Tải CV PDF</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Nguyễn Thị Anh Thi</span>
+          <span>(+84) 948 275 769 · anhthi20041105@gmail.com · TP. Hồ Chí Minh</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
